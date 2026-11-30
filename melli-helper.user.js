@@ -69,7 +69,7 @@ function setupFirstTime() {
     reloadVideo();
     activeVideoTitle = getActiveVideoTitle();
     setupVideo();
-    enableSpamBlocker();
+    // enableSpamBlocker();
 }
 
 function setupVideo() {
